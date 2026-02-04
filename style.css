@@ -1,0 +1,120 @@
+* {
+    font-family: Roboto;
+}
+
+#container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+#addBookBtn {
+    width: 100px;
+    height: 40px;
+    background-color: rgb(255, 247, 247);
+    border-radius: 8px;
+}
+
+.book {
+    border: 2px, solid, rgb(230, 159, 213);
+    border-radius: 8px;
+    padding: 5px;
+    width: auto;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: top;
+    align-items: left;
+}
+
+.title {
+    font-size: 24px;
+    width: 100%;
+    height: auto;
+}
+
+.author {
+    font-style: italic;
+    width: 100%;
+    height: auto;
+}
+
+.status {
+    text-align: right;
+    color: rgb(251, 157, 173);
+    align-self: right;
+    width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: rgb(252, 229, 233);
+    padding: 20px;
+    margin: 0;
+}
+
+.note {
+    flex: 1;
+}
+
+.delete-button {
+    width: 60px;
+    height: 20px;
+    background-color: rgb(255, 247, 247);
+    border-radius: 4px;
+    justify-self: end;
+    align-items: end;
+}
+
+.add-book {
+    background-color: rgb(255, 161, 233);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 20px;
+    color: white;
+}
+
+.add-book>* {
+    display: flex;
+    gap: 16px;
+}
+
+.add-book>*>input {
+    display: inline-flex;
+    flex-grow: 1;
+    gap: 8px;
+    border-color: white;
+    
+}
+
+#submit-button {
+    max-width: 40px;
+}
+
+#notes {
+    display: inline-flex;
+    flex-direction: column;
+    height: 80px;
+    text-wrap: wrap;
+    justify-self: flex-start;
+    box-shadow: none;
+}
+
+.readCheckboxDiv {
+    display: flex;
+    gap: 8px;
+    justify-content: space-around;
+}
+
+#read-checkbox {
+    flex-grow: 0;
+}
