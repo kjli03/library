@@ -77,8 +77,15 @@ function addNewBook() {
     titleInput.type = "text";
     titleInput.id = "name";
     titleInput.required = true;
+    titleInput.addEventListener("invalid", (event) => {
+        titleInput.setCustomValidity("Enter book title!");
+    });
+    titleInput.addEventListener("input", (event) => {
+        titleInput.setCustomValidity("");
+    });
     titleDiv.appendChild(titleLabel);
     titleDiv.appendChild(titleInput);
+
 
     const authorDiv = document.createElement("div");
     authorDiv.className = "new-book-form";
@@ -87,6 +94,12 @@ function addNewBook() {
     const authorInput = document.createElement("input");
     authorInput.type = "text";
     authorInput.required = true;
+    authorInput.addEventListener("invalid", (event) => {
+        authorInput.setCustomValidity("Enter author name!");
+    });
+    authorInput.addEventListener("input", (event) => {
+        authorInput.setCustomValidity("");
+    });
     authorDiv.appendChild(authorLabel);
     authorDiv.appendChild(authorInput);
 
